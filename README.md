@@ -1,5 +1,5 @@
-# IF3170_G27_AyamTerbang
-Tugas Besar 1 IF3170 Artificial Intelligence
+# Hotel Booking Cancellation Prediction
+Built and evaluated five classifiers from scratch for a Kaggle competition: K-nearest neighbors, a C4.5 decision tree, logistic regression, a support vector machine, and Naive Bayes. 
 
 ## Jalankan aplikasi
 
