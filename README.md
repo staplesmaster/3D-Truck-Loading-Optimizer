@@ -1,5 +1,5 @@
-# Hotel Booking Cancellation Prediction
-Built and evaluated five classifiers from scratch for a Kaggle competition: K-nearest neighbors, a C4.5 decision tree, logistic regression, a support vector machine, and Naive Bayes. 
+# 3D Truck Loading Optimizer
+Optimizes how packages are placed across trucks to maximize total cargo value within 3D space and weight constraints. Compares multiple hill-climbing variants, simulated annealing, and a genetic algorithm on the same packing problem
 
 ## Jalankan aplikasi
 
